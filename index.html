@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For You 💘</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="card" id="card">
+      <div class="badge">💌 Valentine’s</div>
+
+      <h1 id="headline">Will you be my Valentine? 💘</h1>
+      <p class="sub" id="subline">I made a tiny website just for you.</p>
+
+      <div class="nameRow">
+        <label for="nameInput">Your name</label>
+        <div class="nameControls">
+          <input id="nameInput" maxlength="24" placeholder="Type your name…" />
+          <button class="secondary" id="useNameBtn" type="button">Set</button>
+        </div>
+      </div>
+
+      <div class="btns">
+        <button id="yesBtn" type="button">Yes 😍</button>
+        <button id="noBtn" type="button">No 🙈</button>
+      </div>
+
+      <div class="tools">
+        <button class="secondary" id="musicBtn" type="button" aria-pressed="false">🔈 Music: Off</button>
+        <button class="secondary" id="copyLinkBtn" type="button">🔗 Copy link</button>
+      </div>
+
+      <p class="hint" id="hint">Tip: try clicking “No” 😉</p>
+    </section>
+  </main>
+
+  <!-- Celebration overlay -->
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="box">
+      <div class="big" id="yayTitle">YAY!!! 🥰💞</div>
+      <p id="yayText">Best answer ever.</p>
+
+      <!-- Use your own file: assets/yay.gif OR keep the URL -->
+      <img id="yayImg" class="gif" alt="celebration"
+           src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhneWpuYjduNDIwM3V6dnZuZmFtdzduaXJpZ2QwbGV3dmZtejA5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ie4CIIvQS0bk3zwZlM/giphy.gif" />
+
+      <div class="overlayBtns">
+        <button id="closeBtn" class="secondary" type="button">Close</button>
+        <button id="shareBtn" type="button">Send to you 💬</button>
+      </div>
+
+      <p class="tiny">PS: Love you to the moon and Back <br>
+        <code>Yours Truly, Annoying Wife</code></p>
+    </div>
+  </div>
+
+  <!-- Optional music (put assets/song.mp3 if you want) -->
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
